@@ -1,4 +1,4 @@
 interface:
-  display_name: "Solo Product Company"
-  short_description: "Run a one-person product company with five AI roles"
-  default_prompt: "Use the five-role workflow to audit, plan, build, test, and operate this product."
+  display_name: "Solo Company"
+  short_description: "Turn ideas into validated MVP steps"
+  default_prompt: "Use Solo Company to turn this idea or product task into one clear next action, using one primary role and evidence-based handoffs."

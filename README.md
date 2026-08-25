@@ -1,6 +1,6 @@
 # Solo Company
 
-`solo-company` is a Codex Skill for running a one-person product company with a coordinated five-role AI workflow. It helps an individual developer turn an idea into a product through planning, design, implementation, verification, and customer feedback while keeping scope and acceptance explicit.
+`solo-company` is a Codex Skill for individual developers who want to turn a rough idea into a validated product step or a small MVP. It routes each request through one focused mode and one primary AI role instead of starting a large process for every task.
 
 ## Who it is for
 
@@ -16,6 +16,14 @@
 3. **Full-stack engineering** — inspect and modify frontend, backend, data, permissions, and deployment surfaces.
 4. **QA and release** — test normal, error, permission, duplicate-submit, migration, and release paths.
 5. **Operations and customer success** — validate real customer workflows, collect feedback, and turn recurring issues into product work.
+
+## The five modes
+
+- **Idea** — generate and score up to three opportunities, then choose one experiment.
+- **Validate** — test user pain, reachability, and payment behavior with a time-boxed plan.
+- **MVP** — define the smallest useful flow, non-goals, and acceptance criteria.
+- **Build** — implement a focused slice and report evidence and limitations.
+- **Operate** — turn real feedback or metrics into the next product experiment.
 
 ## Install
 
@@ -41,6 +49,8 @@ $solo-product-company
 
 Then describe the product task. The skill selects a primary role, brings in other roles only when needed, and records what was verified locally versus what still needs real-device, cloud, or founder acceptance.
 
+For ongoing projects, it can keep founder context in `docs/founder/` (`context.md`, `ideas.md`, `decisions.md`, `experiments.md`, `backlog.md`, and `metrics.md`).
+
 ## Human decision boundary
 
 This is an operating model for a one-person company, not a fully autonomous company. The founder remains responsible for goals, scope, budget, priorities, external publication, production deployment, and final acceptance.
@@ -49,4 +59,6 @@ This is an operating model for a one-person company, not a fully autonomous comp
 
 - `SKILL.md` — core workflow and decision boundaries
 - `agents/openai.yaml` — Codex display metadata and default prompt
-- `references/roles-and-handoffs.md` — role matrix and handoff record
+- `references/idea-lab.md` — idea scoring and seven-day validation experiments
+- `references/output-templates.md` — decision-ready artifacts for each mode
+- `references/roles-and-handoffs.md` — role contracts and conditional handoffs
